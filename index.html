@@ -308,7 +308,7 @@
   }
 
   /* HD BizFlow appearance — adapted from BeaconDesk; business data and layout remain intact. */
-  header.top{overflow:visible;}
+  header.top{overflow:visible;z-index:2;}
   header.top::before,header.top::after{border-radius:inherit;}
   header.top::after{inset:0;width:auto;height:auto;background:var(--hdr-glow) left top/360px 300px no-repeat;}
   header.top .toolbar{position:absolute;top:14px;right:16px;z-index:5;margin:0;gap:8px;flex-wrap:nowrap;}
@@ -360,7 +360,7 @@
   [data-skin="clay"] nav.tabs{border:0;gap:8px;}
   [data-skin="clay"] nav.tabs button{top:0;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--clay);}
   [data-skin="clay"] nav.tabs button.active{background:var(--primary);border-color:var(--primary);color:#fff;}
-  [data-skin="clay"] :is(button.primary,.chat-fab,.chat-head){background:linear-gradient(145deg,#8b6fe6,#6344c5);color:#fff;box-shadow:var(--clay);}
+  [data-skin="clay"] :is(button.primary,.chat-fab,.chat-head){background:linear-gradient(145deg,#7353cd,#5939b7);color:#fff;box-shadow:var(--clay);}
   [data-skin="clay"] button.primary:hover{background:var(--primary-hover);}
   [data-skin="clay"] :is(.skin-btn,.device-badge,.ios-theme){box-shadow:var(--clay);}
   /* Soft UI — BeaconDesk neumorphic surfaces; inputs inset, controls raised. */
